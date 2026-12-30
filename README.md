@@ -17,24 +17,20 @@ Outside work, I ship my own projects.
 
 <table>
   <tr>
-    <td><img src="https://alihandemirdas.com.tr/img/finansx.png" width="44" height="44" alt=""></td>
-    <td><b>FinansX</b><br>Live prices for currencies, gold and crypto</td>
-    <td nowrap><a href="https://apps.apple.com/us/app/finansx-g%C3%BCncel-d%C3%B6viz-alt%C4%B1n/id6742147857">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.katreo.finansx">Google Play</a></td>
+    <td width="70"><img src="https://alihandemirdas.com.tr/img/finansx.png" width="44" height="44" alt=""></td>
+    <td><b>FinansX</b><br>Live prices for currencies, gold and crypto<br><a href="https://apps.apple.com/us/app/finansx-g%C3%BCncel-d%C3%B6viz-alt%C4%B1n/id6742147857">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.katreo.finansx">Google Play</a></td>
   </tr>
   <tr>
-    <td><img src="https://alihandemirdas.com.tr/img/petvitals.png" width="44" height="44" alt=""></td>
-    <td><b>PetVitals</b><br>An AI assistant for your pet's health</td>
-    <td nowrap><a href="https://apps.apple.com/tr/app/petvitals-ai-pet-care/id6747075653?l=tr">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.katreo.petvitals">Google Play</a></td>
+    <td width="70"><img src="https://alihandemirdas.com.tr/img/petvitals.png" width="44" height="44" alt=""></td>
+    <td><b>PetVitals</b><br>An AI assistant for your pet's health<br><a href="https://apps.apple.com/tr/app/petvitals-ai-pet-care/id6747075653?l=tr">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.katreo.petvitals">Google Play</a></td>
   </tr>
   <tr>
-    <td><img src="https://alihandemirdas.com.tr/img/kalyn.svg" width="44" height="44" alt=""></td>
-    <td><b>Kalyn</b><br>Client tracking for dietitians, with AI that reads meal photos</td>
-    <td nowrap><a href="https://kalyn.com.tr">Website</a> · <a href="https://apps.apple.com/tr/app/kalyn-diyetisyen-takibi/id6827447503">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.katreo.calyn">Google Play</a></td>
+    <td width="70"><img src="https://alihandemirdas.com.tr/img/kalyn.svg" width="44" height="44" alt=""></td>
+    <td><b>Kalyn</b><br>Client tracking for dietitians, with AI that reads meal photos<br><a href="https://kalyn.com.tr">Website</a> · <a href="https://apps.apple.com/tr/app/kalyn-diyetisyen-takibi/id6827447503">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.katreo.calyn">Google Play</a></td>
   </tr>
   <tr>
-    <td><img src="https://alihandemirdas.com.tr/img/droneranker.svg" width="44" height="44" alt=""></td>
-    <td><b>Drone Ranker</b><br>Drone news, US rules and buying guides</td>
-    <td nowrap><a href="https://www.droneranker.com">Website</a></td>
+    <td width="70"><img src="https://alihandemirdas.com.tr/img/droneranker.svg" width="44" height="44" alt=""></td>
+    <td><b>Drone Ranker</b><br>Drone news, US rules and buying guides<br><a href="https://www.droneranker.com">Website</a></td>
   </tr>
 </table>
 
