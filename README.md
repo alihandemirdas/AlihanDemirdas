@@ -43,6 +43,7 @@ I'm doing a master's focused on NLP and LLMs, and writing about what I learn. St
 I've started contributing to other people's projects. My latest pull requests:
 
 <!-- prs:start -->
+- [google/adk-go](https://github.com/google/adk-go/pull/3350): fix(skilltoolset): list skills whose directory is a link (open)
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet/pull/76): Read Turkish guidance: W102 and the never\_run template (open)
 <!-- prs:end -->
 
